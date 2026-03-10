@@ -1,0 +1,16 @@
+.eachitem {
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.imgs {
+  width: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.eachitem:hover {
+  transform: scale(1.05);
+}

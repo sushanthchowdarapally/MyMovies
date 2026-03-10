@@ -1,0 +1,31 @@
+.bg-originals {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.banner-content{
+    padding-left: 15%;
+    height: 350px;
+    width: 300px;
+}
+.banner-title{
+    Font:HK Grotesk;
+    font-weight:600;
+    Size:64px;
+    line-height:62px;
+    letter-spacing: 0px;
+    color: white;
+}
+.banner-overview{
+    color: white;
+}
+
+/* loader styling */
+.loader-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 605px;
+    width: 100vw;
+    background-color: #000;
+}

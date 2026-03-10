@@ -1,0 +1,78 @@
+.bg-originals {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.banner-content {
+    padding-left: 15%;
+    height: 350px;
+    width: 300px;
+}
+
+.banner-title {
+    Font: HK Grotesk;
+    font-weight: 600;
+    Size: 64px;
+    line-height: 62px;
+    letter-spacing: 0px;
+    color: white;
+}
+
+.banner-overview {
+    color: white;
+}
+
+.eachitem {
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    padding-left: 40px;
+}
+
+.imgs {
+    width: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.eachitem:hover {
+    transform: scale(1.05);
+}
+
+.mid-cont {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.bottom-cont {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.whole-cont {
+    background-color: #131313;
+    width: 100vw;
+}
+
+.pop-heading {
+    font-family: HK Grotesk;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    color: #94A3B8;
+}
+
+.pop-para {
+    color: white;
+    font-family: HK Grotesk;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+}

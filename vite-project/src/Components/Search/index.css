@@ -1,0 +1,22 @@
+.whole-search-cont {
+    background-color: #131313;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100vw;
+}
+.search-cont{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 30px;
+}   
+
+.search-mov-img{
+    width: 300px;
+    border-radius: 10px;
+}
+.search-mov-img:hover{
+    transform: scale(1.05);
+    transition: all 0.3s ease-out;
+}

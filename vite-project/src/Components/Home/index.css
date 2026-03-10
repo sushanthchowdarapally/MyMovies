@@ -1,0 +1,14 @@
+
+.home-trends{
+    margin: 50px;
+}
+.home-ori{
+    margin: 50px;
+}
+.home{
+    background-color: #131313;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
